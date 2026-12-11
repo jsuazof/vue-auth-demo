@@ -25,8 +25,8 @@ importers:
         specifier: ^24.12.0
         version: 24.12.0
       '@vitejs/plugin-vue':
-        specifier: ^6.0.11
-        version: 6.0.11(vite@8.4.1(@types/node@24.12.0)(yaml@2.8.3))(vue@3.5.47(typescript@5.9.3))
+        specifier: ^6.1.1
+        version: 6.1.1(vite@8.4.1(@types/node@24.12.0)(yaml@2.8.3))(vue@3.5.47(typescript@5.9.3))
       '@vue/tsconfig':
         specifier: ^0.9.0
         version: 0.9.0(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3))
@@ -209,8 +209,8 @@ packages:
   '@types/web-bluetooth@0.0.21':
     resolution: {integrity: sha512-oIQLCGWtcFZy2JW77j9k8nHzAOpqMHLQejDA48XXMWH6tjCQHz5RCFz1bzsmROyL6PUm+LLnUiI4BCn221inxA==}
 
-  '@vitejs/plugin-vue@6.0.11':
-    resolution: {integrity: sha512-m48lskIUJGlB6qUiYhDMI8nd2ngeidz2U4nKTjqI13cFMu5rH8JeEILPkDtK9Fk/TjBA2pkj8AlbenqDaKu+ww==}
+  '@vitejs/plugin-vue@6.1.1':
+    resolution: {integrity: sha512-ESHe2nVa454xILK3YHLF0NCbtk6CMib3VdxAcGuyis1P6amD5WtTxkPXrQc6s6NtGzqz/Nf9aNA22wJJA8rK7g==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       vite: ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
@@ -816,7 +816,7 @@ snapshots:
 
   '@types/web-bluetooth@0.0.21': {}
 
-  '@vitejs/plugin-vue@6.0.11(vite@8.4.1(@types/node@24.12.0)(yaml@2.8.3))(vue@3.5.47(typescript@5.9.3))':
+  '@vitejs/plugin-vue@6.1.1(vite@8.4.1(@types/node@24.12.0)(yaml@2.8.3))(vue@3.5.47(typescript@5.9.3))':
     dependencies:
       '@rolldown/pluginutils': 1.1.1
       vite: 8.4.1(@types/node@24.12.0)(yaml@2.8.3)
